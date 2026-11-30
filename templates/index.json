@@ -195,6 +195,8 @@
         "rating": "4.9",
         "review_count": 47,
         "price_meta": "inkl. moms · fri frakt",
+        "show_pay_note": true,
+        "show_compat": false,
         "description": "Väggmonterad och auto-indragande. Efter varje laddning rullas kabeln in av sig själv. Inga trassel, ingen markkontakt, ingen daglig irritation. IP44-klassad för utomhusbruk året om i alla klimat.",
         "badge": "Bästsäljare",
         "show_overlay": true,
@@ -253,6 +255,8 @@
         "rating": "4.7",
         "review_count": 23,
         "price_meta": "inkl. moms · fri frakt",
+        "show_pay_note": true,
+        "show_compat": false,
         "description": "Din Type 2-kabel är inte gjord för att slängas i bagageluckan i en hög. Ändå är det precis så de flesta elbilsägare förvarar sin laddkabel – ihoprullad, hoptrasslad och nedstoppad där den får plats. Med Vinda Go, den handhållna kabelvindan,  får din laddkabel äntligen den ordning den förtjänar.",
         "badge": "",
         "show_overlay": false,
@@ -288,7 +292,7 @@
             "name": "Erik L.",
             "location": "Stockholm, SE",
             "product": "Vinda Home",
-            "quote": "Monterades på under 15 minuter. Kabeln dras in perfekt varje gång. Min uppfart har aldrig sett bättre ut."
+            "quote": "Monterades på under 1 minuter. Kabeln dras in perfekt varje gång. Min uppfart har aldrig sett bättre ut."
           }
         },
         "r2": {
@@ -393,4 +397,3 @@
     "final-cta"
   ]
 }
-
