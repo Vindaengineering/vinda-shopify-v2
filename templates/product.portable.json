@@ -117,7 +117,7 @@
           "type": "trust",
           "settings": {
             "icon": "award",
-            "label": "CE-märkt"
+            "label": "Slitstark plast"
           }
         }
       },
@@ -145,8 +145,8 @@
           "type": "feature",
           "settings": {
             "icon": "shield-check",
-            "title": "IP44-klassad",
-            "body": "Slitstark plast klarar allt från sol till regn och damm. Klarar alla väder."
+            "title": "Håller kontakten på plats",
+            "body": "Två fästen följer med, ett för Typ 2-kontakten och ett universellt."
           }
         },
         "f3": {
@@ -161,8 +161,8 @@
           "type": "feature",
           "settings": {
             "icon": "award",
-            "title": "CE - märkt",
-            "body": "Ansvarsfullt tillverkad och testad för att du ska kunna känna dig trygg."
+            "title": "Slitstark plast",
+            "body": "Vindan väger 800 gram och är 24 cm i diameter."
           }
         }
       },
@@ -252,7 +252,7 @@
           "settings": {
             "product": "",
             "label": "Portabel vinda",
-            "sub_specs": "3,6 kW · Fjäder-indragning · IP44",
+            "sub_specs": "För din egen kabel · Upp till 10 m · Rullas för hand",
             "badge": "",
             "url": "/products/vinda-go"
           }
